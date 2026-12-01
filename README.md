@@ -5,3 +5,7 @@ This code is part of a larger lab assignment and is therefore built around answe
 and mainly how different numerical methods work and what their limits are. These become apparent when transitioning to a stiff ODE
 for example. The last part is the actual parameter optimisation where "comfort" is increased by reducing the bumpiness of the ride
 while also making sure that the safety is still the same as before.
+
+![Original values of feather constants](Amplitude_original)
+
+![Optimized values of feather constants](Amplitude_optimized)
