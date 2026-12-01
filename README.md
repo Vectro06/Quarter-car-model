@@ -6,6 +6,6 @@ and mainly how different numerical methods work and what their limits are. These
 for example. The last part is the actual parameter optimisation where "comfort" is increased by reducing the bumpiness of the ride
 while also making sure that the safety is still the same as before.
 
-![Original values of feather constants](Amplitude_original)
+![Original values of feather constants](Amplitude_original.png)
 
-![Optimized values of feather constants](Amplitude_optimized)
+![Optimized values of feather constants](Amplitude_optimized.png)
